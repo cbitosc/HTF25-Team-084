@@ -1,0 +1,13 @@
+day,time,subject,room,instructor
+Monday,09:00-10:30,Math 101,Room A,Dr. Smith
+Monday,10:45-12:15,Physics 201,Room B,Prof. Johnson
+Tuesday,09:00-10:30,Computer Science 101,Lab C,Dr. Lee
+Tuesday,10:45-12:15,English Lit,Room D,Ms. Davis
+Wednesday,09:00-10:30,History 102,Room E,Dr. Wilson
+Wednesday,10:45-12:15,Biology 101,Lab F,Prof. Taylor
+Thursday,09:00-10:30,Chemistry 201,Room G,Dr. Brown
+Thursday,10:45-12:15,Art History,Room H,Ms. Garcia
+Friday,09:00-10:30,Economics 101,Room I,Prof. Miller
+Friday,10:45-12:15,Psychology 201,Room J,Dr. Anderson
+Saturday,,
+Sunday,,
